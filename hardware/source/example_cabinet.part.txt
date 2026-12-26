@@ -1,0 +1,18 @@
+partdown 3
+part "Example cabinet" {
+  bought
+  designation "An example, for the pictures only"
+  mass 12 kg
+  color "#c9ced1"
+  // rough: a common wall-mounted sheet-steel cabinet, open in front
+  param w = 400 mm in 250..800 mm "Width"
+  param d = 210 mm in 150..400 mm "Depth"
+  param h = 500 mm in 300..1200 mm "Height"
+  sketch plan on xy { outline = rect(w, d, center: [0, d / 2]) }
+  body = extrude(plan, h)
+  hollow = shell(open: body.front, wall: 1.5 mm)
+  // The rim that the door shuts against
+  sketch rim_plan on xz(-1.5 mm) { front = rect(w, h, center: [0, h / 2]) - rect(w - 40 mm, h - 40 mm, center: [0, h / 2]) }
+  rim = extrude(rim_plan, 1.5 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

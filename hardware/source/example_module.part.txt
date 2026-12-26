@@ -1,0 +1,16 @@
+partdown 3
+part "Example rail device" {
+  bought
+  designation "An example, for the pictures only"
+  mass 120 g
+  color "#e9eaec"
+  // rough: outline of a circuit breaker or a rail socket
+  param w = 18 mm in 10..120 mm "Width"
+  param d = 60 mm in 20..80 mm "Depth"
+  param h = 80 mm in 30..100 mm "Height"
+  sketch plan on xz { outline = rect(w - 0.6 mm, h) }
+  body = extrude(plan, d)
+  sketch nose_plan on xz(d) { nose = rect(w - 0.6 mm, h * 0.5) }
+  nose = extrude(nose_plan, 8 mm)
+  frame back = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

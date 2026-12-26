@@ -1,0 +1,16 @@
+partdown 3
+part "Example cabinet door" {
+  bought
+  designation "An example, for the pictures only"
+  mass 4 kg
+  color "#c9ced1"
+  // rough: a plain sheet, hung from its edge at x = 0
+  param w = 396 mm in 100..800 mm "Width"
+  param h = 496 mm in 100..1200 mm "Height"
+  sketch plan on xz { outline = rect(w, h, center: [w / 2, h / 2]) }
+  sheet = extrude(plan, 1.5 mm)
+  frame hinge = place(origin: [0, 0, 0], z: [0, 0, 1])
+  // Inside of the door, just below the contact on the rim
+  frame magnet_seat = place(origin: [258 mm, 1.5 mm, 466 mm], z: [0, 1, 0], x: [1, 0, 0])
+  frame magnet_top = place(origin: [258 mm, 6.5 mm, 466 mm], z: [0, 1, 0], x: [1, 0, 0])
+}

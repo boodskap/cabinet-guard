@@ -1,0 +1,24 @@
+{
+ "model": "main.model.json",
+ "out": "../../docs/images",
+ "looks": {"cell": "lipo", "charger": "board", "radio": "xiao_radio", "sensor": "board", "pack": "blue", "cover": "blue", "lock": "teal", "pod": "blue", "door_contact": "cream", "door_magnet": "dark"},
+ "exploded": {
+  "rows": ["lock", ["lid", "pack"], ["sensor", "radio", "cell", "charger"], "cover", "case", ["door_contact", "door_magnet"], "riser", "pod"],
+  "shift": {"door_*": [5, -90, 0], "riser": [-14, -90, 0], "pod": [-80, -25, 0]},
+  "labels": {
+   "lock": ["Turning bar", "printed, holds the pack"],
+   "lid": ["Lid with vents", "printed"],
+   "pack": ["Battery pack shell", "printed, snaps out"],
+   "sensor": ["Sensor board", "SHT31 or SHT40"],
+   "radio": ["XIAO nRF52840 Sense", "+ Wio-SX1262, 865 MHz"],
+   "cell": ["LiPo battery", "1800 mAh, protected"],
+   "charger": ["Charger board", "TP4056, USB-C"],
+   "cover": ["Pack cover", "printed"],
+   "case": ["Case with vents", "printed"],
+   "door_contact": ["Door contact", "MC-38, wired half"],
+   "door_magnet": ["Magnet", "other half, on the door"],
+   "riser": ["Risers", "printed, for steel"],
+   "pod": ["Antenna pod", "printed, for metal cabinets"]
+  }
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "title": "Hangs for years",
+ "format": "5.159",
+ "target": 3,
+ "body": "case",
+ "inputs": [
+  "pack.mass + cover.mass + cell.mass + charger.mass",
+  "lid.mass + radio.mass + sensor.mass + lock.mass"
+ ],
+ "partMaterial": "PETG",
+ "madeFor": {
+  "loads": "source=d9jhm072166136261;axis=z;parts=2adiv,1,0 31uq2,2,0 3iv3f,1,1 4w1e5,1,1 bpv4o,1,1 gp3ep,1,1 gxkt9,2,0 i603r,1,1 nk2mj,1,1 rvjac,1,1 yud2a,1,1;3iv3f:contact=-41.4,42.8,-39,39 -2,88.2,0.4,38.8 0,23.6,8,12.6;4w1e5:contact=-41.4,42.8,-41.4,41.4 -2,88.2,40.6,88.2 0,23.6,21.6,23.6;bpv4o:contact=-41.4,42.8,-17.4,32.6 -2,88.2,2.6,36.6 0,23.6,10.2,20.2;gp3ep:contact=-41.4,42.8,-20.5,-7.5 -2,88.2,20.3,51.3 0,23.6,23.6,23.6;i603r:contact=-41.4,42.8,1.5,22.5 -2,88.2,49,71 0,23.6,2.2,20;nk2mj:contact=-41.4,42.8,-41,41.2 -2,88.2,0.4,38.8 0,23.6,9.6,23.6;rvjac:contact=-41.4,42.8,-36.6,-19.4 -2,88.2,1.4,30.4 0,23.6,16,20.8;yud2a:contact=-41.4,42.8,-28,-16 -2,88.2,60,70 0,23.6,10,12.5;pack.mass + cover.mass + cell.mass + charger.mass @ pack.mass:g1:13.26048 cover.mass:g1:6.131393 cell.mass:g1:36 charger.mass:g1:3 @ pack.mass+cover.mass+cell.mass+charger.mass=58.39187;lid.mass + radio.mass + sensor.mass + lock.mass @ lid.mass:g1:8.632224 radio.mass:g1:9 sensor.mass:g1:1 lock.mass:g1:2.176013 @ lid.mass+radio.mass+sensor.mass+lock.mass=20.80824;4w1e5:layout=3940,0,0,64.4,22.6,84.2,90.2,23.6;nk2mj:layout=3160,0,0.1,19.6,16.6,84.2,90.2,23.6;3iv3f:layout=3000,0,0,19.6,10.3,84.2,90.2,23.6;bpv4o:layout=1700,0,7.6,19.6,15.2,84.2,90.2,23.6;rvjac:layout=499,0,-28,15.9,18.4,84.2,90.2,23.6;i603r:layout=462,0,12,60,11.1,84.2,90.2,23.6;yud2a:layout=120,0,-22,65,11.3,84.2,90.2,23.6;gp3ep:layout=403,0,-14,35.8,26.6,84.2,90.2,23.6;making=iyvxux;weighed=1lmu3g2,1pwshzv 1gwllsq,jbqc2c 1g40wpr,1pwshzv xtx18p,qhhciq 1ay9t7n,qhhciq 1go8lje,qhhciq feul3z,qhhciq rbmg9n,jbqc2c;#=17ttw5y",
+  "strength": "formed=",
+  "answer": "source=d9jhm072166136261;axis=z;solid=2213468067;strength=2138563891;up=[0,0,1];asked=1434829871;seconds=48",
+  "edges": "12daaml=x -9~-1 -11.5~11 middle min0:-7.25 max0:-2.75,y 15.6~23.6 7.6~31.6 middle min0:17.35 max0:21.85|wall_screws hole [0,0,-1] from [-7.25,17.35,0] to [-2.75,21.85,4] 0t7z-m3x4-279-qhd0-@0jqb;b1y8o3=x 23~31 13~35.5 middle min0:24.75 max0:29.25,y 15.6~23.6 7.6~31.6 middle min0:17.35 max0:21.85|wall_screws hole [0,0,-1] from [24.75,17.35,0] to [29.25,21.85,4] 0t7z-s0yb-279-zc4n-@ep7g;1k8438=x -14~-14 -15.3~-12.7 middle min:-15.3 max:-12.7,y 22~22 44.5~47.1 near min:44.5 min:44.5,z 23.6~23.6 9.6~21.6 near max:21.6 max:21.6"
+ },
+ "partBox": [
+  [-41.4,-2,0],
+  [42.8,88.2,23.6]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,1],
+ "loadDuration": "315576000 s",
+ "temperature": "50 °C",
+ "clamps": [
+  {
+   "name": "Pack screw 1",
+   "faces": [
+    "pack_pad flat [0,0,1] from [-11.5,7.6,4] to [11,31.6,4] 0t7z-m3x4-97-ejug-@fp21"
+   ],
+   "between": {
+    "x": ["-9 mm","-1 mm"],
+    "y": ["15.6 mm","23.6 mm"]
+   }
+  },
+  {
+   "name": "Pack screw 2",
+   "faces": [
+    "pack_pad flat [0,0,1] from [13,7.6,4] to [35.5,31.6,4] 0t7z-s0yb-97-3583-@fp21"
+   ],
+   "between": {
+    "x": ["23 mm","31 mm"],
+    "y": ["15.6 mm","23.6 mm"]
+   }
+  },
+  {
+   "name": "End screw 1",
+   "faces": [
+    "end_screws hole [0,0,1] from [-37.8,69.2,0] to [-33.8,73.2,2.8] 0t7z-m3x4-220-gq3m-@s24e"
+   ]
+  },
+  {
+   "name": "End screw 2",
+   "faces": [
+    "end_screws hole [0,0,1] from [33.8,69.2,0] to [37.8,73.2,2.8] 0t7z-s0yb-220-73nj-@7x6d"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "Pack on the bar",
+   "faces": [
+    "lock_pilot hole [0,0,-1] from [-15.3,44.5,9.6] to [-12.7,47.1,21.6] 0t7z-lpm3-314-@b1pz"
+   ],
+   "through": ["-14 mm","22 mm","23.6 mm"],
+   "force": [0,0,"1 N"]
+  },
+  {
+   "name": "Lid and boards",
+   "faces": [
+    "lid_pilots hole [0,0,-1] from [-37.25,81.95,12.6] to [-35.15,84.05,21.6] 0t7z-bkrc-314-h4ab-7oz5-@phe2",
+    "lid_pilots hole [0,0,-1] from [35.15,81.95,12.6] to [37.25,84.05,21.6] 0t7z-seke-314-soms-l48w-@i0f5"
+   ],
+   "force": [0,0,"1 N"]
+  }
+ ]
+}

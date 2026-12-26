@@ -1,0 +1,26 @@
+{
+ "model": "cutaway.model.json",
+ "out": "../../docs/images",
+ "hide": ["lid", "pack", "lock"],
+ "looks": {"cell": "lipo", "charger": "board", "radio": "xiao_radio", "sensor": "board", "pod": "blue", "cover": "blue",
+  "cabinet": "#aeb7bc", "door": "#aeb7bc", "plate": "#d7dadb", "breaker*": "cream", "socket": "cream", "phone_charger": "dark",
+  "door_contact": "cream", "door_magnet": "dark"},
+ "cutaway": {
+  "cut": ["cabinet", "door", "plate", "wall"],
+  "plane": {"axis": "x", "at": 125, "remove": "+"},
+  "view": [1, 0.12, 0.2],
+  "scene": [{"name": "wall", "box": [480, 22, 560], "at": [0, 221.2, 240], "look": "wall"}],
+  "labels": {
+   "door_contact": ["Door contact", "on the frame", "l"],
+   "door_magnet": ["Its magnet", "on the door", "l"],
+   "radio": ["XIAO + LoRa radio", "feels shaking, sends"],
+   "cell": ["LiPo battery", "snaps out to charge"],
+   "sensor": ["Sensor board", "heat and humidity"],
+   "case": ["Printed case", "screwed to the side", "l"],
+   "pod": ["Antenna pod", "outside the metal"],
+   "phone_charger": ["Phone charger", "shows if there is power", "r"],
+   "breaker": ["Mains parts", "for the electrician only", "r"],
+   "cabinet": ["Steel cabinet", "blocks the radio", "r"]
+  }
+ }
+}
