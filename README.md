@@ -8,6 +8,10 @@ One battery box for an electrical, telecom or control cabinet that you can print
 
 The case is 83 × 90 × 24 mm, plus 1.4 mm at the battery latch and 6 mm at the turning bar.
 
+![Top and bottom of the circuit board](docs/images/pcb.png)
+
+![The board with the radio boards on it](docs/images/pcb_assembled.png)
+
 > [!IMPORTANT]
 > This is a proof of concept, meant for a company to take and develop into a finished product. The program compiles and its logic is tested on a computer, but nothing has been printed, wired or run on real boards yet. Have someone qualified check the design and the wiring before you use it.
 
@@ -153,9 +157,7 @@ Leave the climate board's other pins open. The radio board uses D1 to D5 and D8 
 
 ## Circuit board
 
-![Top and bottom of the circuit board](docs/images/pcb.png)
-
-![The board with the radio boards on it](docs/images/pcb_assembled.png)
+The pictures of the board are [at the top of this page](#cabinet-guard).
 
 The board replaces the wiring above, and D0 needs no cutting. The radio boards are the same bought ones, and the program does not change. It also adds protection against a battery plugged in the wrong way round, and two capacitors at the radio's supply.
 
